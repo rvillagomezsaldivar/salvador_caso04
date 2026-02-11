@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <!--Enlazar el HTML con el CSS externo-->
+</head>
+<body>
+    <!-- Bloque principal de la pagina -->
+    <main> 
+        <h1>TIPO DE COMIDA Y CALORÍAS ESTIMADAS</h1>     
+        <form id="frmCalorias">
+            <label for="comida">Eliga la categoria de comida:</label>
+            <select id="comida">
+                <option value="1">1(Desayuno)</option>
+                <option value="2">2(Almuerzo)</option>
+                <option value="3">3(Cena)</option>
+                <option value="4">4(Snack)</option>
+            </select>
+
+            <label for="porcion">Seleccione la porción:</label>
+            <select id="porcion">
+                <option value="A">A(Ligero)</option>
+                <option value="B">B(Estandar)</option>
+                <option value="C">C(Abundante)</option>
+                
+            </select>
+
+            <button onclick="CalculoCalorias()" type="button">Calcular calorias</button> 
+
+            <button onclick="NuevaConsulta()" type="button" >Nueva comida</button>
+        </form>  
+        <div id="resultados">
+
+        </div>
+    </main>
+
+<!-- Enlazar el HTML con la libreria de javascript -->
+    <script src="scripts.js"></script>
+</body>
+</html>
